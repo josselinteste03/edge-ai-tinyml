@@ -1,0 +1,6 @@
+numpy
+pandas
+pyserial
+pygame
+# Only needed to load / retrain the Keras model:
+tensorflow
