@@ -1,0 +1,7 @@
+{
+  "split": "by file (6/2/2 per class)",
+  "test_frames": 523,
+  "test_accuracy_frame": 0.9369024856596558,
+  "test_accuracy_recording": 1.0,
+  "n_params": 12738
+}
